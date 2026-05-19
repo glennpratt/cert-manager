@@ -1,0 +1,20 @@
+apiVersion: v2
+name: libdns-webhook
+description: A cert-manager webhook for DNS-01 challenges using libdns providers
+type: application
+version: 0.1.0
+appVersion: "0.1.0"
+keywords:
+  - cert-manager
+  - webhook
+  - dns01
+  - libdns
+  - acme
+  - letsencrypt
+home: https://github.com/libdns/cert-manager
+sources:
+  - https://github.com/libdns/cert-manager
+  - https://github.com/libdns/libdns
+maintainers:
+  - name: libdns
+    email: al-libdns@none.at

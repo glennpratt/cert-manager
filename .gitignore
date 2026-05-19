@@ -1,0 +1,15 @@
+**/.claude
+**/.vscode
+**/webhook
+**/_out
+reports/
+**/apiserver.local.config
+
+# Go build/test artifacts
+**/.gocache/
+**/bin/
+*.test
+*.out
+*.prof
+.coverprofile
+coverage.out
