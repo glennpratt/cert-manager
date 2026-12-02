@@ -91,7 +91,8 @@ jobs:
 
       - name: Publish chart to gh-pages
         run: |
-          PAGES_URL="https://libdns.github.io/cert-manager"
+          # GitHub Pages URL of the repository being released, so forks index their own chart repo
+          PAGES_URL="https://${GITHUB_REPOSITORY_OWNER,,}.github.io/${GITHUB_REPOSITORY#*/}"
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
 
