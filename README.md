@@ -525,6 +525,16 @@ Run tests without external control-plane dependencies:
 make test
 ```
 
+### Providers outside the libdns org
+
+`libdnsregistry/providers.go` is generated from the libdns org compatibility scan plus
+[`libdnsregistry/extra-providers.json`](libdnsregistry/extra-providers.json), which lists
+compatible providers maintained elsewhere (same JSON format as the scan). Currently:
+
+| Provider | Credential Keys | Documentation |
+|----------|-----------------|---------------|
+| **Akamai Edge DNS** (`akamai`) | `host`, `client_token`, `client_secret`, `access_token` (optional `account_key`) | [glennpratt/libdns-akamai](https://github.com/glennpratt/libdns-akamai) |
+
 ### Adding a New Provider
 
 This example shows how to add the **Hetzner** provider (v2.0.1) which supports the latest libdns v1.1.1.

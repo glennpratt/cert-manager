@@ -4,6 +4,7 @@ package libdnsregistry
 import (
 	libdnsacmedns "github.com/libdns/acmedns"
 	libdnsacmeproxy "github.com/libdns/acmeproxy"
+	libdnsakamai "github.com/glennpratt/libdns-akamai"
 	libdnsalidns "github.com/libdns/alidns"
 	libdnsall_inkl "github.com/libdns/all-inkl"
 	libdnsarvancloud "github.com/libdns/arvancloud"
@@ -85,6 +86,11 @@ var registry = RegistryStore{
 	"acmeproxy": &RegistryProvider{
 		Init: func(conf [][]byte) (Provider, error) {
 			return initProvider[libdnsacmeproxy.Provider](conf)
+		},
+	},
+	"akamai": &RegistryProvider{
+		Init: func(conf [][]byte) (Provider, error) {
+			return initProvider[libdnsakamai.Provider](conf)
 		},
 	},
 	"alidns": &RegistryProvider{

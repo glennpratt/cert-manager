@@ -1,6 +1,6 @@
 package main
 
-//go:generate go run ./libdnsregistry/generate/generate.go code reports/libdns-provider-compat/providers.json libdnsregistry/providers.go
+//go:generate go run ./libdnsregistry/generate/generate.go code reports/libdns-provider-compat/providers.json libdnsregistry/providers.go libdnsregistry/extra-providers.json
 import (
 	"context"
 	"encoding/json"

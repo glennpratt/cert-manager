@@ -1,0 +1,9 @@
+[
+  {
+    "repo": "akamai",
+    "module_path": "github.com/glennpratt/libdns-akamai",
+    "libdns_requirement": "v1.1.1",
+    "status": "compatible",
+    "reason": "Maintained outside the libdns org; added by hand."
+  }
+]
