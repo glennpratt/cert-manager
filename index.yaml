@@ -1,0 +1,28 @@
+apiVersion: v1
+entries:
+  libdns-webhook:
+  - apiVersion: v2
+    appVersion: 1.1.1-akamai.1
+    created: "2026-12-02T14:23:14.62936213Z"
+    description: A cert-manager webhook for DNS-01 challenges using libdns providers
+    digest: fcb1e18ece028227de1df23130a9d1b66c1ea68fd9f475752dce8613a9292fae
+    home: https://github.com/libdns/cert-manager
+    keywords:
+    - cert-manager
+    - webhook
+    - dns01
+    - libdns
+    - acme
+    - letsencrypt
+    maintainers:
+    - email: al-libdns@none.at
+      name: libdns
+    name: libdns-webhook
+    sources:
+    - https://github.com/libdns/cert-manager
+    - https://github.com/libdns/libdns
+    type: application
+    urls:
+    - https://glennpratt.github.io/cert-manager/libdns-webhook-1.1.1-akamai.1.tgz
+    version: 1.1.1-akamai.1
+generated: "2026-12-02T14:23:14.628806242Z"
